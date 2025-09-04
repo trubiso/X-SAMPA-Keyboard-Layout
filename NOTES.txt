@@ -1,0 +1,31 @@
+--- NOTES ---
+
+\ and ` are now prefix instead of postfix: @\ is \@ and @` is `@.
+Some replacements have been made due to KLC not supporting multi-diacritics.
+
+Replacements:
+	_?\  --> _? (there's no overlap and it's quicker)
+	`    --> _` (rhotacization diacritic)
+	_B_L --> _1
+	_H_T --> _2
+	_R_F --> _3
+
+AltGr replacements:
+	r\`  --> AltGr + r
+	b_<  --> AltGr + b
+	d_<  --> AltGr + d
+	g_<  --> AltGr + g
+	G_<  --> AltGr + q
+	||   --> AltGr + \
+	|\|\ --> AltGr + Shift + \ (or \ followed by AltGr + \)
+	<F>  --> AltGr + Shift + F
+	<R>  --> AltGr + Shift + R
+
+Additions:
+	Labiodental flap: ⱱ --> AltGr + v (there is no X-SAMPA symbol for this IPA character)
+	Tone symbols to create advanced contours
+		AltGr + 1 --> ˩
+		AltGr + 2 --> ˨
+		AltGr + 3 --> ˧
+		AltGr + 4 --> ˦
+		AltGr + 5 --> ˥
